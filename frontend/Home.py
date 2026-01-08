@@ -4,6 +4,17 @@ import matplotlib.pyplot as plt
 import re
 
 st.set_page_config(page_title="WELCOME IPL 2025 DASHBOARD", layout="wide")
+
+# Add Vercel Speed Insights
+st.markdown(
+    """
+    <script>
+        window.si = window.si || function () { (window.siq = window.siq || []).push(arguments); };
+    </script>
+    <script defer src="/_vercel/speed-insights/script.js"></script>
+    """,
+    unsafe_allow_html=True,
+)
 st.title("IPL 2025 Full Dataset Viewer")
 
 # Load data
