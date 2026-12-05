@@ -32,3 +32,10 @@ git clone https://github.com/sayan1432/IPL-2025-Full-Dataset-Dashboard.git
 cd IPL-2025-Full-Dataset-Dashboard
 pip install -r requirements.txt
 streamlit run frontend/Home.py
+```
+
+---
+
+## 📊 Performance Monitoring
+
+This application is integrated with **Vercel Speed Insights** for real-time performance monitoring. See [SPEED_INSIGHTS_SETUP.md](SPEED_INSIGHTS_SETUP.md) for setup instructions and details.
